@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>F1 Strategy Simulator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>🏎️ F1 Strategy Simulator</h1>
+
+<div class="grid">
+<div>
+<label>Season</label>
+<select id="year"></select>
+
+<label>Team</label>
+<select id="team"></select>
+
+<label>Driver</label>
+<select id="driver"></select>
+
+<label>Circuit</label>
+<select id="circuit">
+<option>Silverstone</option>
+<option>Monza</option>
+<option>Monaco</option>
+<option>Spa</option>
+<option>Suzuka</option>
+<option>Interlagos</option>
+</select>
+</div>
+
+<div>
+<div class="images">
+<img id="teamLogo" alt="Team Logo">
+<img id="driverPhoto" alt="Driver Photo">
+</div>
+
+<label>Weather</label>
+<select id="weather">
+<option>Dry</option>
+<option>Mixed</option>
+<option>Wet</option>
+</select>
+
+<label>Starting Tyre</label>
+<select id="tyre">
+<option>Soft</option>
+<option>Medium</option>
+<option>Hard</option>
+<option>Intermediate</option>
+<option>Wet</option>
+</select>
+
+<label>Pit Lap</label>
+<input id="pitlap" type="number" value="25" min="1" max="78">
+</div>
+</div>
+
+<button id="qualiBtn">Run Qualifying</button>
+<div id="qualiResult">No qualifying run.</div>
+
+<button id="simulateBtn">Simulate Race</button>
+<div id="result">Race result will appear here.</div>
+
+<h2>🏆 Championship</h2>
+<table>
+<thead><tr><th>Pos</th><th>Driver</th><th>Points</th></tr></thead>
+<tbody id="standings"></tbody>
+</table>
+
+<div class="career">
+<h2>📅 Career Mode</h2>
+<p>Current Season: <span id="careerYear">2010</span></p>
+<button id="nextSeason">Next Season</button>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
